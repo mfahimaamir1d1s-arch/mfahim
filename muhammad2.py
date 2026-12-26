@@ -1,7 +1,6 @@
 import os
 import streamlit as st
 from PIL import Image
-
 import streamlit as st
 from os import listdir
 from math import ceil
@@ -13,7 +12,7 @@ st.set_page_config(layout="wide", initial_sidebar_state=97000)
 with st.sidebar:
     st.write('## Sidebar')
 
-
+st.title("Malik Farhan", text_alignment="center")
 directory = r'images'
 files = listdir(directory)
 
